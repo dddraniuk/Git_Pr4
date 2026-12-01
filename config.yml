@@ -1,0 +1,4 @@
+app:
+  name: My Project
+  version: 1.0
+  environment: development
